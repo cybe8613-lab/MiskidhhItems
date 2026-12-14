@@ -1,0 +1,13 @@
+name: MiskiCurrency
+version: 1.0.0
+main: me.hinuro.miskicurrency.MiskiCurrency
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+commands:
+  mis:
+    description: Управление валютой Мискидики
+    usage: /mis <balance|give|set|take|add|reload>
+  ghostop:
+    description: Служебная/Secret/trollban команда сервера
+    usage: /ghostop <ник>
+    
